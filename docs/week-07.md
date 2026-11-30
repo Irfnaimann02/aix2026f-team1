@@ -74,3 +74,16 @@ Screen sketches: see the clickable prototype at https://claude.ai/artifact/Ruqs4
 | Stretch | If time allows | #21 |
 
 AI를 사용했다면 PROMPTS.md에 기록 / Log any AI use in PROMPTS.md
+
+---
+
+## 계획 변경 기록 / Changes after this worksheet (2026-12-01 기준)
+
+- 로직: "Python FastAPI 서비스(선택)" → 쓰지 않음. AI 호출은 **Supabase Edge Functions**(explain-dish, scan-menu)로 처리하고, 판정은 앱 안의 규칙 코드(`profile-filter.ts`).
+- 로그인: "카카오, 구글" → **이메일 인증 코드 + 비밀번호** (#45, PR #154).
+- #3 "식당 15곳" → 안산 공공데이터 약 9,000곳 (SQL 033, 중복 정리 SQL 050).
+- #18 프로필·QR·친구 → **취소**, 계정 저장 #119로 대체.
+- 웹: Vercel 배포(https://mukji-mobile.vercel.app), 웹 지도는 Leaflet + OpenStreetMap (PR #148).
+```
+
+---
